@@ -164,7 +164,7 @@ jobs:
       - name: Establish Tailscale Connection
         run: |
           & "$env:ProgramFiles\Tailscale\tailscale.exe" up `
-            --authkey=${{ secrets.K7 }} `
+            --authkey=${{ secrets.K8 }} `
             --hostname=gh-runner-$env:GITHUB_RUN_ID
 
           # Wait for IP
